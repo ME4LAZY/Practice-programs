@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+            font-family: Arial;
+        }
+        .w {
+             background-color: rgb(82,229,82);
+             color: white;
+             border-radius: 2px;
+             padding: 2px;
+             font-size: 14px;
+             display: inline-block;
+             width: 14px;
+             text-align: center;
+        } 
+        .l {
+            background-color: rgb(229, 82, 82);
+            color: white;
+            border-radius: 2px;
+            padding: 2px;
+            font-size: 14px;
+            display: inline-block;
+            width: 14px;
+            text-align: center;
+        }
+        .d {
+            background-color: rgb(180, 178, 178);
+            color: white;
+            border-radius: 2px;
+            padding: 2px;
+            font-size: 14px;
+            display: inline-block;
+            width: 14px;
+            text-align: center;
+        } 
+        .flag {
+            width: 30px;
+        }
+        .country {
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .win {
+            background-color: rgb(148, 254, 148);
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .loss {
+            background-color: rgb(250, 214, 214);
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .tie {
+            background-color: rgb(245, 254, 148);
+            border-radius: 10px;
+            padding: 5px;            
+        }
+        .nr {
+            background-color: rgb(246, 183, 252);
+            border-radius: 10px;
+            padding: 5px;           
+        }
+        tr {
+            box-shadow: 2px 2px 2px gray;
+            padding: 15px;
+            margin-bottom: 10px;
+            background-color: rgb(220, 217, 217);
+            text-align: center;
+        }
+        .name {
+            text-align: left;
+        }
+        .nt {
+            text-align: right;
+        }
+        .trow {
+            display: grid;
+            grid-template-columns: 8fr 8fr;
+            margin-top: 20px;
+            background-color: rgb(220, 217, 217);
+            padding: 10px;
+            font-family: Arial;
+        }
+        .ps1-row {
+            text-align: left;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .ps-row {
+            text-align: right;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <table width = "100%" cellspaceing="5" cellpadding = "5" frame = "void" border="0">
+        <caption> WTC 2023 - Points Table </caption>
+        <colgroup span="1">
+        <thead>
+            <tr height="50" valign="center">
+                <th width="250" >Teams</th>
+                <th>M</th>
+                <th>W</th>
+                <th>L</th>
+                <th>T</th>
+                <th>D</th>
+                <th>N/R</th>
+                <th>PT</th>
+                <th>PCT</th>
+                <th>Series From</th>
+                <th>Next</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="name"><span>1</span> <span><img src="../images/SA.png" class="flag"></span><span class="country">SOUTH AFRICA</span></td>
+                <td>12</td>
+                <td>8</td>
+                <td>3</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>100</td>
+                <td>69.44</td>
+                <td><span class="w">W</span> <span class="w">W</span> <span class="w">W</span> <span class="w">W</span> <span class="w">W</span><span class="bi bi-chevron-down"></span></td>
+                <td class="nt"> - </td>
+            </tr>
+            <tr>
+                <td class="name"><span>2</span> <span><img src="../images/AU.png" class="flag"></span><span class="country">AUSTRALIA</span></td>
+                <td>17</td>
+                <td>11</td>
+                <td>4</td>
+                <td>0</td>
+                <td>2</td>
+                <td>0</td>
+                <td>130</td>
+                <td>63.73</td>
+                <td><span class="l">L</span> <span class="w">W</span> <span class="d">D</span> <span class="w">W</span> <span class="w">W</span><span class="bi bi-chevron-down"></span></td>
+                <td class="nt">vs SL,SL</td>
+               </tr>
+            <tr>
+                <td class="name"><span>3</span> <span><img src="../images/IND.png" class="flag"></span><span class="country">INDIA</span></td>
+                <td>19</td>
+                <td>9</td>
+                <td>8</td>
+                <td>0</td>
+                <td>2</td>
+                <td>0</td>
+                <td>114</td>
+                <td>50.00</td>
+                <td><span class="w">W</span> <span class="l">L</span> <span class="d">D</span> <span class="l">L</span> <span class="l">L</span><span class="bi bi-chevron-down"></span></td>
+                <td class="nt"> - </td>
+            </tr>
+            <tr>
+                <td class="name"><span>4</span> <span><img src="../images/NZD.png" class="flag"></span><span class="country">NEW ZEALAND</span></td>
+                <td>14</td>
+                <td>7</td>
+                <td>7</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>81</td>
+                <td>48.21</td>
+                <td><span class="w">W</span> <span class="w">W</span> <span class="l">L</span> <span class="l">L</span> <span class="w">W</span><span class="bi bi-chevron-down"></span></td>
+                <td class="nt"> - </td>
+            </tr>
+            <tr>
+                <td class="name"><span>5</span> <span><img src="../images/SL.png" class="flag"></span><span class="country">SRI LANKA</span></td>
+                <td>11</td>
+                <td>5</td>
+                <td>6</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>60</td>
+                <td>45.45</td>
+                <td><span class="w">W</span> <span class="w">W</span> <span class="w">W</span> <span class="l">L</span> <span class="l">L</span><span class="bi bi-chevron-down"></span></td>
+                <td class="nt">vs AUS,AUS</td>
+            </tr>
+            <tr>
+                <td class="name"><span>6</span> <span><img src="../images/ENG.png" class="flag"></span><span class="country">ENGLAND</span></td>
+                <td>22</td>
+                <td>11</td>
+                <td>10</td>
+                <td>0</td>
+                <td>1</td>
+                <td>0</td>
+                <td>114</td>
+                <td>43.18</td>
+                <td><span class="l">L</span> <span class="l">L</span> <span class="w">W</span> <span class="w">W</span> <span class="l">L</span><span class="bi bi-chevron-down"></span></td>
+                <td class="nt"> - </td>
+            </tr>
+            <tr>
+                <td class="name"><span>7</span> <span><img src="../images/BANGL.png" class="flag"></span><span class="country">BANGALADESH</span></td>
+                <td>12</td>
+                <td>4</td>
+                <td>8</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>45</td>
+                <td>31.25</td>
+                <td><span class="l">L</span> <span class="l">L</span> <span class="l">L</span> <span class="l">L</span> <span class="w">W</span><span class="bi bi-chevron-down"></span></td>
+                <td class="nt"> - </td>
+            </tr>
+            <tr>
+                <td class="name"><span>8</span> <span><img src="../images/PAK.png" class="flag"></span><span class="country">PAKISTAN</span></td>
+                <td>12</td>
+                <td>4</td>
+                <td>8</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>35</td>
+                <td>24.31</td>
+                <td><span class="l">L</span> <span class="w">W</span> <span class="w">W</span> <span class="l">L</span> <span class="l">L</span><span class="bi bi-chevron-down"></span></td>
+                <td class="nt">vs WI,WI</td>
+            </tr>
+            <tr>
+                <td class="name"><span>9</span> <span><img src="../images/WEST IND.png" class="flag"></span><span class="country">WEST INDIES</span></td>
+                <td>11</td>
+                <td>2</td>
+                <td>7</td>
+                <td>0</td>
+                <td>2</td>
+                <td>0</td>
+                <td>32</td>
+                <td>24.24</td>
+                <td><span class="l">L</span> <span class="d">D</span> <span class="l">L</span> <span class="w">W</span> <span class="l">L</span><span class="bi bi-chevron-down"></span></td>
+                <td class="nt">vs PAK,PAK</td>
+            </tr>
+        </tbody>
+        <tfoot>
+        </tfoot>
+    </table>
+    <div class="trow">
+        <div class="ps1-row">
+            <span>Point Summary</span>
+        </div>
+        <div class="ps-row">
+            <span class="win">Win</span>
+            <span class="loss">Loss</span>
+            <span class="tie">Tie</span>
+            <span class="nr">No Result</span>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+
+<!-- <tr>
+    <td colspan="6">
+        <span>Point Summary</span>
+    </td>
+    <td colspan="5" align="right">
+        <span class="win">Win</span>
+        <span class="loss">Loss</span>
+        <span class="tie">Tie</span>
+        <span class="nr">No Result</span>
+    </td>
+</tr> -->

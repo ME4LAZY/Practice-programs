@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial;
+        }
+        header {
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            background-color: rgb(216, 216, 216);
+        }
+        .debug span {
+            background-color: rgb(210, 208, 208);
+            padding: 5px;
+            border-radius: 4px;
+            margin-right: 5px;
+        }
+        .signin span {
+            margin-right: 10px;
+        }
+        .btn-premium {
+            background-color: rgb(255, 241, 224);
+            color: red;
+            padding: 5px;
+            border-radius: 5px;
+        }
+        section {
+            margin-top: 5px;
+            height: 530px;
+            display: grid;
+            grid-gap: 10px;
+            grid-template-columns: 6fr 6fr;
+        }
+        .panel-left,.panel-right {
+            background-color: white;
+            border-radius: 5px;
+            overflow: auto;
+            padding: 20px;
+        }
+        .left-panel-header span{
+            margin-right: 10px;
+        }
+        .left-icons span {
+            background-color: gray;
+            padding: 5px;
+            border-radius: 5px;
+            color: white;
+        }
+        samp {
+            background-color: lightgray;
+            border-radius: 5px;
+            padding: 2px;
+        }
+        p {
+            line-height: 25px;
+        }
+        .panel-right pre {
+            font-size: 15px;
+        }
+        var {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <span>JS.</span>
+            <span>30 Days Java Script</span>
+            <span class="bi bi-chevron-left"></span>
+            <span class="bi bi-chevron-right"></span>
+            <span class="bi bi-file"></span>
+        </div>
+        <div class="debug">
+            <span class="bi bi-bug"></span>
+            <span class="bi bi-play">Run</span>
+            <span class="bi bi-cloud-arrow-left">Submit</span>
+            <span class="bi bi-file"></span>
+        </div>
+        <div class="signin">
+            <span class="bi bi-columns-gap"></span>
+            <span class="bi bi-gear"> Register or Sign in</span>
+            <span class="btn-premium">Premium</span>
+        </div>
+    </header>
+    <section>
+        <div class="left-panel">
+            <div class="left-panel-header">
+                <span class="bi bi-file-binary">Description</span>
+                <span class="bi bi-book">Editorial</span>
+                <span class="bi bi-funnel">Solutions</span>
+                <span class="bi bi-clock-histroy">Submissions</span>
+            </div>
+            <div>
+                <h1>2667. Create Hello World Function</h1>
+                <div class="left-icons"><span>Easy</span><span class="bi bi-lock-fill">Companies</span></div>
+                <p>
+                    Write a function <samp>CreateHelloWorld</samp>. it should return a new function that always returns <samp>"Hello World"</samp>.
+                </p>
+                <div>
+                    <pre>
+                        input: args =  []
+                        Output: "Hello World"
+                        Explanation:
+                        const f = CreateHelloWorld();
+                        f();// "Hello World"
+
+                        The function returned by createHelloWorld should always return "Hello World".
+                    </pre>
+                </div>
+            </div>
+        </div>
+        <div class="right-panal">
+            <pre>
+                <ol>
+                    <li>/**</li>
+                    <li>*@return {Function}</li>
+                    <li>*</li>
+                    <code>
+                        var <var>createHelloWorld</var> = function() {
+
+                            return function(...args) {
+
+                            }
+                        };
+                    </code>
+                    /**
+                    *const f = createHelloWorld();
+                    *f();// "Hello World"
+                    */
+                </ol>
+            </pre>
+        </div>
+    </section>
+    <footer></footer>
+</body>
+</html>

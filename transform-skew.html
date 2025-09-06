@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .pic-1 {
+            transform: skewY(-40deg) translateX(-100px);
+        }
+        .pic-2 {
+            transform: skewY(40deg) translateX(100px);
+            transition: 2s;
+        }
+        .pic-3 {
+            transform: skewY(40deg) translate(100px,200px);
+            transition: 3s;
+        }
+        img {
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+    <img class="pic-1" src="../images/kids-fashion.jpg" width="200" height="200">
+    <img class="pic-2" src="../images/kids-fashion.jpg" width="200" height="200">
+    <img class="pic-3" src="../images/kids-fashion.jpg" width="200" height="200">
+</body>
+</html>

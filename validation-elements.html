@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input:optional+span {
+            display: none;
+        }
+        input:required+span {
+            display: inline;
+            color: red;
+        }
+        input~div {
+            display: none;
+        }
+        input:invalid~div {
+            display: block;
+            color: red;
+            font-size: 13px;
+        }
+        input:invalid {
+            box-shadow: 2px 2px 2px red;
+            border: 1px solid red;
+        }
+        input:valid+span {
+            display: none;
+        }
+        input:valid {
+            box-shadow: 2px 2px 2px green;
+            border: 1px solid green;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <dl>
+            <dt>User Name</dt>
+            <dd><input type="text"><span>*</span></dd>
+            <dt>Email</dt>
+            <dd><input type="text" required><span>*</span>
+                <div>Invalid Email</div>
+            </dd>
+            <dt>Mobile</dt>
+            <dd><input type="text" required pattern="\+91\d{10}"><span>*</span>
+                <div>Invalid Mobile</div>
+            </dd>
+            <dt>Age</dt>
+            <dd><input type="number" min="15" max="30"><span>*</span>
+                <div>Age 15 to 30 only</div>
+            </dd>
+        </dl>
+    </form>
+</body>
+</html>

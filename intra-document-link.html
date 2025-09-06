@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header {
+            background-color: black;
+            color: white;
+            padding: 5px;
+        }
+        section {
+            display: grid;
+            grid-template-columns: 2fr 10fr;
+        }
+        main {
+            height: 500px;
+            overflow: auto;
+        }
+        ul {
+            list-style: none;
+        }
+        li {
+            background-color: black;
+            color: white;
+            margin-bottom: 20px;
+            font-size: 20px;
+            width: 100px;
+            padding: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        li:hover {
+            background-color: yellow;
+        }
+        li:hover a {
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2 align = "center">Shopper</h2>
+    </header>
+    <section>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#women"><img src="../images/women-fashion.jpg" width="100" height="100"></a></li>
+                <li><a href="#men">Men</a></li>
+            </ul>
+        </nav>
+        <main>
+            <h2 id="home">Home</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magnam officiis nulla distinctio nisi quasi a soluta ipsam. Ducimus distinctio non omnis in accusamus consequuntur, blanditiis doloremque! Ut eligendi saepe cupiditate?</p>
+            <h2 id="women">Women Fashion</h2>
+            <img src="../images/women-fashion.jpg" width="200" height="200">
+            <div>
+                <a href="#home">Back to Top</a>
+            </div>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magnam officiis nulla distinctio nisi quasi a soluta ipsam. Ducimus distinctio non omnis in accusamus consequuntur, blanditiis doloremque! Ut eligendi saepe cupiditate?</p>
+            <figure id="laptop">
+                <img src="../images/women-shopping.jpg" width="200" height="200">
+                <figcaption>Laptops</figcaption>
+            </figure>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Architecto sequi nisi obcaecati, sed voluptatum pariatur saepe? Rerum ipsum debitis quisquam fuga repellendus vero incidunt rem sequi sint facilis? Modi, ab.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid nesciunt commodi earum animi magnam maxime tempore quod ducimus, deserunt iusto, libero officia a non labore praesentium cupiditate vitae eius! Consectetur!</p>
+            <h2 id="men">Men Fashion</h2>
+            <img src="../images/men-fashion.jpg" width="200" height="200">
+            <div>
+                <a href="#home">Back to Top</a>
+            </div>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Optio ea deserunt rem laborum vel pariatur ipsum animi, eos nisi repudiandae quos quo! Numquam, quas dolores. Fugiat dolor provident eveniet aut!</p>
+        </main>
+    </section>
+</body>
+</html>

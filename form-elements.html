@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <dl>
+            <dt>User Name</dt>
+            <dd><input type="text" name="Username"></dd>
+            <dt>Mobile</dt>
+            <dd><input type="text" autofocus placeholder="+91 & 10 digits" name="Mobile"></dd>
+            <dt>OTP</dt>
+            <dd><input type="text" name="otp" required maxlength="4" minlength="2"></dd>
+            <dt>Search Topic</dt>
+            <dd>
+                <input type="text" name="Search Topic" list="Topics">
+                <datalist  id="Topics">
+                    <option>JavaScript Tutorial</option>
+                    <option>CSS Tutorial</option>
+                    <option>CSS Examples</option>
+                    <option>JavaScript Examples</option>
+                    <option>HTML Tutorial</option>
+                    <option>HTML Projects</option>
+                    <option>JavaScript Projects</option>
+                </datalist>   
+            </dd>
+        </dl>
+        <button>Submit</button>
+    </form>
+</body>
+</html>

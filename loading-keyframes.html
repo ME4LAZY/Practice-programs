@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        @keyframes Spin
+        {
+            from {
+                transform: rotate(0deg);
+            }
+            50% {
+                border-bottom: 20px solid yellow;
+                transform: rotate(180deg) scale(2);
+            }
+            to {
+                transform: rotate(360deg) scale(1);
+            }
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        div {
+            width: 200px;
+            height: 200px;
+            border-radius: 200px;
+            border-left: 20px solid black;
+            border-top: 20px solid black;
+            border-right: 20px solid black;
+            border-bottom: 20px solid red;
+            animation-name: Spin;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p {
+            text-align: justify;
+        }
+        p::first-letter {
+            font-size: 30px;
+            float:left;
+        }
+        p::first-line {
+            color: blue;
+        }
+        p::selection {
+            background-color: yellow;
+            font-size: 50px;
+        }
+        ul {
+            list-style: none;
+            display: flex;
+        }
+        li::after {
+            content: ">";
+        }
+        li:last-child::after {
+            content: " ";
+        }
+    </style>
+<body>
+    <ul>
+        <li> Home </li>
+        <li> Electronics </li>
+        <li> Apple Mobiles </li>
+        <li> iPhone</li>
+    </ul>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus quis quo in! Amet, dolorem aspernatur iusto blanditiis tenetur reprehenderit nisi voluptates laboriosam ab dicta molestiae sed ullam natus sunt cum! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo minus unde ratione eius doloribus cum hic, velit similique quibusdam placeat eum totam omnis officiis beatae? Quos necessitatibus repellat aut ad?</p>
+</body>
+</html>

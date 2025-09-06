@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        body {
+            display: flex;
+        }
+        .loader {
+            width: 48px;
+            height: 48px;
+            border: 3px solid black;
+            border-radius: 50%;
+            box-sizing: border-box;
+            position: relative;
+            animation: prixClipFix 2s linear infinite;
+        }
+        .loader::before{
+            content: " ";
+            box-sizing: border-box;
+            position: absolute;
+            inset: 0px;
+            border-radius: 50%;
+            border: 5px solid red;
+            animation: prixClipFix 1s linear infinite reverse, rotate s linear infinite;
+        }
+        @keyframes rotate {
+            0% {
+                transform: rotate(0deg)
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        @keyframes prixClipFix {
+            0% {
+                clip-path: polygon(50% 50%,0 0,0 0,0 0,0 0,0 0);
+            }
+            25% {
+                clip-path: polygon(50% 50%,0 0,100% 0,100% 0,100% 0,100% 0);
+            }
+            50% {
+                clip-path:polygon(50% 50%,0 0,100% 0,100% 100%,100% 100%,100% 100%);
+            }
+            75% {
+                clip-path:polygon(50% 50%,0 0,100% 0,100% 100%,0 100%,0 100%)
+            }
+            100% {
+                clip-path:polygon(50% 50%,0 0,100% 0,100% 100%,0 100%,0 0)
+            }
+        }
+    </style>
+</head>
+<body>
+    <span class="loader"></span>
+</body>
+</html>

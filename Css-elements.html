@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .user-name+div {
+         display: none;   
+        }
+        .user-name:focus+div {
+            display: block;
+            font-size: 12px;
+            color: goldenrod;
+        }
+        .user-name:focus {
+            border: 1px solid goldenrod;
+            border-radius: 5px;
+            outline: none;
+        }
+        .mobile:read-only {
+            cursor: not-allowed;
+            background-color: lightgray;
+            border: none;
+        }
+        button:disabled {
+            background-color: lightyellow;
+            cursor: not-allowed;
+        }
+        .terms+label {
+                color: red;
+        }
+        .terms:checked+label {
+            color: green;
+        }
+        .terms~button {
+            display: none;
+        }
+        .terms:checked~button {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <dl>
+            <dt>User Name</dt>
+            <dd><input type="text" placeholder="Name min 4 chars" class="user-name">
+            <div>Name min 4 chars</div>
+            </dd>
+            <dt>Mobile</dt>
+            <dd>
+                <input type="text" readonly class="mobile" value="+919876543210">
+            </dd>
+            <dt>Terms of Service</dt>
+            <dd>
+                <textarea rows="4" cols="40" disabled>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, numquam perspiciatis architecto nulla sapiente velit assumenda laboriosam possimus molestias voluptas consequatur dolorum quaerat? Porro magni commodi distinctio obcaecati mollitia delectus. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus odit corrupti nostrum atque at iste dicta quo ratione sapiente sunt. Cumque minus itaque possimus cum, voluptas beatae? Quis, et! Mollitia!</textarea>
+            </dd>
+            <dd>
+                <input type="checkbox" class="terms"> <label> I Accept </label>
+                <br><br>
+                <button disabled>Submit</button>
+            </dd>
+        </dl>
+    </form>
+</body>
+</html>

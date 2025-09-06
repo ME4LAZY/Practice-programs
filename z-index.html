@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            border: 1px solid black;
+            position: absolute;
+        }
+        .women-fashion {
+            background-image: url("../images/women-fashion.jpg");
+            background-size: cover;
+            width: 400px;
+            height: 400px;
+            z-index: 0;
+        }
+        .men-fashion {
+            background-image: url("../images/men-fashion.jpg");
+            background-size: cover;
+            width: 600px;
+            height: 400px;
+            left: 500px;
+            top: 200px;
+            z-index: 2;
+        }
+        .kids-fashion {
+            background-image: url("../images/kids-fashion.jpg");
+            background-size: cover;
+            width: 500px;
+            height: 400px;
+            left: 100px;
+            top: 250px;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="women-fashion"></div>
+    <div class="men-fashion"></div>
+    <div class="kids-fashion"></div>
+</body>
+</html>

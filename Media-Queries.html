@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        header {
+            border: 1px solid gray;
+            box-shadow: 2px 2px 2px black;
+            padding: 10px;
+        }
+        @media screen and (max-width: 600px) {
+            header {
+                display: flex;
+                justify-content: space-between;
+            }
+            nav {
+                display: none;
+            }
+        }
+        @media screen and (min-width: 601px) {
+            header {
+                display: flex;
+                justify-content: space-between;
+            }
+            nav {
+                display: inline;
+            }
+            nav span {
+                padding-right: 50px;
+            }
+            .bi-justify {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>Shopper.</div>
+        <nav>
+            <span>Home</span>
+            <span>Shop</span>
+            <span>Pages</span>
+            <span>Blog</span>
+            <span>Docs</span>
+        </nav>
+        <button class="bi bi-justify"></button>
+    </header>
+</body>
+</html>
